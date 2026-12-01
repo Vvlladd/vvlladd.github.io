@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vlad Toma — Staff iOS Engineer &amp; Open-Source Builder</title>
+  <meta name="description" content="Vlad Toma builds iOS products, on-device AI and open-source developer tools. Explore Room(Scan), Ember, Agent Control Plane and his Swift Connection talk.">
+  <meta name="theme-color" content="#f8f7f3">
+  <link rel="canonical" href="https://vvlladd.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vvlladd.github.io/">
+  <meta property="og:title" content="Vlad Toma — Staff iOS Engineer">
+  <meta property="og:description" content="From LiDAR floor plans to offline AI. Apps, open-source tools, writing and talks by Vlad Toma.">
+  <meta property="og:image" content="https://vvlladd.github.io/assets/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vlad Toma, Staff Engineer, Mobile at Showpad. iOS products, on-device AI and open source.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@VladTomaF">
+  <link rel="icon" href="assets/monogram.png" type="image/png">
+  <link rel="preload" href="assets/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Vlad Toma","url":"https://vvlladd.github.io/","image":"https://vvlladd.github.io/assets/vlad-toma.webp","jobTitle":"Staff Engineer, Mobile","worksFor":{"@type":"Organization","name":"Showpad"},"sameAs":["https://github.com/Vvlladd","https://www.linkedin.com/in/vladtoma/","https://medium.com/@vlad_80578","https://x.com/VladTomaF"]}
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="Vlad Toma, home"><span class="mark" aria-hidden="true">vt<span>.</span></span><span>Vlad Toma</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#writing">Writing</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="intro">
+        <p class="eyebrow role"><span aria-hidden="true" class="rule"></span>Staff Engineer, Mobile</p>
+        <h1 id="hero-title">Vlad Toma<span>.</span></h1>
+        <p class="hero-lead">I build iOS apps and the tools behind them.</p>
+        <p class="hero-copy">I work on mobile AI at Showpad. On my own time, I turn rooms into floor plans, put language models on phones, and build open-source tools for engineers.</p>
+        <div class="actions"><a class="button dark" href="#work">Explore my work</a><a class="text-link" href="https://github.com/Vvlladd">GitHub profile</a></div>
+      </div>
+      <figure class="portrait-card">
+        <img src="assets/vlad-toma.webp" width="564" height="508" fetchpriority="high" alt="Vlad Toma, photographed for Swift Connection">
+        <figcaption><a href="https://swiftconnection.io/"><span class="soundwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><span class="eyebrow">Swift Connection · Paris 2026</span><strong>On-device AI at Showpad</strong></span></a></figcaption>
+      </figure>
+    </section>
+
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="work-title">Selected work<span>.</span></h2><a class="text-link" href="#projects">Full project index</a></div>
+        <article class="feature">
+          <div class="feature-copy">
+            <p class="eyebrow"><span class="rule"></span>iOS app · Spatial computing</p>
+            <h3>Room(Scan)</h3>
+            <p>Scan a room with an iPhone. Walk away with a measured floor plan, a 3D model, and a clear picture of what the scan missed.</p>
+            <p>I built a six-part quality score so someone standing in the room can decide whether to scan it again before they leave.</p>
+            <div class="actions"><a class="button light" href="https://apps.apple.com/us/app/room-scan/id6447059850">View on App Store</a><a class="text-link" href="https://www.linkedin.com/posts/vladtoma_most-apps-dont-fail-because-the-technology-activity-7436654647295000576-HwiE">Build notes</a></div>
+          </div>
+          <fieldset class="room-viewer">
+            <legend class="sr-only">Explore Room(Scan) outputs</legend>
+            <input class="sr-only" type="radio" name="room-view" id="room-3d" checked>
+            <input class="sr-only" type="radio" name="room-view" id="room-plan">
+            <input class="sr-only" type="radio" name="room-view" id="room-quality">
+            <div class="room-stage">
+              <img class="cutaway" src="assets/room-cutaway.webp" alt="Cutaway 3D model with walls, a doorway and furniture" width="630" height="600" loading="lazy">
+              <img class="app-shot plan-shot" src="assets/floor-plan.webp" alt="Room(Scan) floor plan with wall geometry and a door swing" width="484" height="1050" loading="lazy">
+              <img class="app-shot quality-shot" src="assets/quality-report.webp" alt="An A-graded scan with separate scores for wall gaps, floor coverage and four other measures" width="484" height="1050" loading="lazy">
+            </div>
+            <div class="view-options"><label for="room-3d">3D model</label><label for="room-plan">Floor plan</label><label for="room-quality">Quality report</label></div>
+          </fieldset>
+        </article>
+
+        <div class="project-pair">
+          <article class="project-card">
+            <a class="card-art acp-art" href="https://github.com/Vvlladd/acp-core" aria-label="Explore Agent Control Plane on GitHub">
+              <img src="assets/workflow-map.webp" width="673" height="757" loading="lazy" alt="ACP workflow showing the lead, builder, reviewer, verifier and approval step">
+            </a>
+            <div class="card-body"><p class="eyebrow">Developer tools · Rust</p><h3>Agent Control Plane</h3><p>I wanted Claude to build and Codex to review without losing the thread. ACP keeps one conversation in charge, gives workers isolated worktrees, and puts the evidence in front of whoever approves the change.</p><div class="card-links"><a class="text-link" href="https://github.com/Vvlladd/acp-core">Explore the source</a><a class="sub-link" href="https://x.com/VladTomaF/status/2111385161464164360">Launch thread</a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="card-art ember-art" href="https://github.com/Vvlladd/Ember" aria-label="Explore Ember on GitHub">
+              <div class="ember-budget" aria-hidden="true"><span>Context window</span><b>962 <small>/ 4,096</small></b><i></i></div><img src="assets/ember-context.webp" width="520" height="1130" loading="lazy" alt="Ember’s token inspector shows the context window and how it is allocated">
+            </a>
+            <div class="card-body"><p class="eyebrow">On-device AI · Swift</p><h3>Ember</h3><p>What does a local model remember about you? I built an iOS chat app that opens its notebook. You can inspect the memories it retrieved and see how much of the model’s context each one takes.</p><div class="card-links"><a class="text-link" href="https://github.com/Vvlladd/Ember">Explore the source</a><a class="sub-link" href="https://medium.com/@vlad_80578/building-transparent-on-device-ai-with-apple-foundation-models-95b6f9d37b56">Engineering notes</a></div></div>
+          </article>
+        </div>
+
+        <section class="index" id="projects" aria-labelledby="index-title">
+          <div class="index-intro"><h3 id="index-title">Project index</h3><p>More apps I’ve worked on with unPi and tools I’ve built with other engineers.</p></div>
+          <div class="index-groups">
+            <details open><summary>Developer tools <span aria-hidden="true"></span></summary>
+              <ul>
+                <li><a href="https://github.com/Vvlladd/ios-preview">iOS Preview</a><span>Run an iOS simulator and inspect app logs inside Claude.</span></li>
+                <li><a href="https://github.com/Vvlladd/AppStoreConnectMCP">App Store Connect MCP</a><span>I worked with Max Hartung to bring store metadata, builds and review workflows into coding assistants.</span></li>
+                <li><a href="https://github.com/Vvlladd/qrspi-orchestrator">QRSPI Orchestrator</a><span>Guide a change from research through implementation with review at each stage.</span></li>
+                <li><a href="https://github.com/Vvlladd/iOSskillsCollection">iOS Skills Collection</a><span>Reusable Swift and iOS workflows for coding agents.</span></li>
+                <li><a href="https://github.com/Vvlladd/acp-plugin">ACP Plugin</a><span>Connect the ACP runtime to a Claude Code or Codex session.</span></li>
+              </ul>
+            </details>
+            <details><summary>Apps with unPi <span aria-hidden="true"></span></summary>
+              <ul>
+                <li><a href="https://apps.apple.com/us/app/lidar-eyes/id1667147843">Lidar Eyes</a><span>Hear nearby obstacles through spatial audio and iPhone LiDAR.</span></li>
+                <li><a href="https://apps.apple.com/us/app/unpi-five/id1670346794">unPi Five</a><span>A five-piece strategy game for solo play or a FaceTime match.</span></li>
+                <li><a href="https://apps.apple.com/us/app/next-slide-please/id1588093998">Next Slide Please</a><span>Send slide cues from an iPhone or Apple Watch.</span></li>
+                <li><a href="https://apps.apple.com/us/app/show-slide-please/id1588091832">Show Slide Please</a><span>A companion app for the person running the presentation.</span></li>
+                <li><a href="https://apps.apple.com/us/app/make-3d/id1667599971">make(3D)</a><span>Turn a set of photos into a 3D model from the Mac menu bar.</span></li>
+                <li><a href="https://apps.apple.com/us/app/unpi-selfie/id1666365351">unPi Selfie</a><span>Use both iPhone cameras to put the photographer in the picture.</span></li>
+              </ul>
+            </details>
+            <details><summary>From the lab <span aria-hidden="true"></span></summary>
+              <ul>
+                <li><a href="https://medium.com/@vlad_80578/i-built-my-ai-agents-a-second-brain-on-two-raspberry-pis-ef4e4dea1b4b">MemPalace on two Pis</a><span>A self-hosted memory shared by my agents, with a touchscreen dashboard.</span></li>
+                <li><strong>Local coding models</strong><span>I give local models the same small Swift and Python fixes, then independently test the patches they propose.</span></li>
+                <li><strong>Mobile test automation</strong><span>I’m turning findings from simulator runs and playtests into repeatable regression cases.</span></li>
+                <li><a href="https://github.com/Vvlladd/SensorFusionAndObjectTracking">Sensor fusion and object tracking</a><span>Earlier robotics work on estimating how objects move.</span></li>
+              </ul>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="writing-section" id="writing" aria-labelledby="writing-title">
+      <div class="wrap writing-grid">
+        <div><p class="eyebrow"><span class="rule"></span>Talks &amp; field notes</p><h2 id="writing-title">Speaking <br>&amp; writing<span>.</span></h2><p class="section-copy">The decisions, the experiments, and the things that broke along the way.</p><a class="text-link" href="https://medium.com/@vlad_80578">My Medium profile</a></div>
+        <ul class="stories">
+          <li><a href="https://swiftconnection.io/"><small>Conference talk · Swift Connection</small><strong>On-device AI at Showpad: evals, local models, offline RAG</strong><span>Paris, November 2026</span></a></li>
+          <li><a href="https://medium.com/showpad-engineering/trusting-the-green-verification-loops-for-coding-agents-and-what-breaks-on-ios-166da0b3925c"><small>Article · Showpad Engineering</small><strong>Trusting the Green</strong><span>How to tell a code defect from a broken simulator when an agent runs your tests.</span></a></li>
+          <li><a href="https://medium.com/@vlad_80578/i-built-my-ai-agents-a-second-brain-on-two-raspberry-pis-ef4e4dea1b4b"><small>Article · Medium</small><strong>I built my AI agents a second brain on two Raspberry Pis</strong><span>Shared memory that I can reach from my Mac or my phone.</span></a></li>
+          <li><a href="https://medium.com/@vlad_80578/building-transparent-on-device-ai-with-apple-foundation-models-95b6f9d37b56"><small>Article · Medium</small><strong>Building Transparent, On-Device AI with Apple Foundation Models</strong><span>Memory, retrieval and a token budget you can actually inspect.</span></a></li>
+          <li><a href="https://www.linkedin.com/posts/vladtoma_since-this-whole-ai-euphoria-started-id-activity-7464909456280276993-HvQd"><small>Build note · LinkedIn</small><strong>Bringing the iOS simulator into Claude</strong><span>The terminal workflow that made me build iOS Preview.</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow"><span class="rule"></span>About me</p><h2 id="about-title">From robotics <br>to iOS<span>.</span></h2><p class="location">Bucharest, Romania</p></div>
+      <div class="about-copy"><p>I got my start building a robot I could control from my phone. These days, I’m usually working on the other end of that connection.</p><p>At Salt Bank, I helped build iOS payment flows, including transfers, currency exchange and transaction approval. At Showpad, I’m a Staff Engineer on mobile. I worked with the team that shipped Genie on iOS, and I’ve shared our work on evaluating models that run offline.</p><p>I like problems you can put in someone’s hands. A floor plan they can measure. A chat answer they can inspect. A tool that shows an engineer exactly which check failed.</p><a class="text-link" href="https://www.linkedin.com/in/vladtoma/">Experience on LinkedIn</a></div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="wrap"><div class="contact-grid"><div><p class="eyebrow"><span class="rule"></span>Get in touch</p><h2>Let’s talk<span>.</span></h2><p>Working on an iOS product, exploring on-device AI, or looking for a conference speaker? I’d love to hear what you have in mind.</p></div><a class="button light" href="https://www.linkedin.com/in/vladtoma/">Connect on LinkedIn</a></div><div class="footer-base"><span class="brand"><span class="mark" aria-hidden="true">vt<span>.</span></span>Vlad Toma</span><nav aria-label="Social profiles"><a href="https://github.com/Vvlladd">GitHub</a><a href="https://www.linkedin.com/in/vladtoma/">LinkedIn</a><a href="https://medium.com/@vlad_80578">Medium</a><a href="https://x.com/VladTomaF">X</a></nav></div></div></footer>
+</body>
+</html>
